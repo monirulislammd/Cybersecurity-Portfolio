@@ -1,23 +1,33 @@
-# CKDF150 - Digital Forensics Investigation
+# CKDF150 - Digital Forensics Investigation (NorthStar)
 
-This folder contains my selected project completed for the Digital Forensics Investigation course at Toronto Metropolitan University.
+## Project Requirements Summary
 
-## Project
+### Project Overview
 
-**NorthStar: Executive Cybersecurity Threat Assessment and Digital Forensic Strategy for AI-Enabled Phishing**
+NorthStar is a fictional organization with approximately 500 employees using Microsoft 365, Azure, Microsoft Entra ID, and Windows endpoints. The project examines an AI-enabled phishing and executive impersonation scenario involving potential account compromise and unauthorized access.
 
-The project examines an AI-enabled phishing scenario involving a fictional organization and develops a cybersecurity threat assessment and digital forensic investigation strategy.
+### Project Objective
 
-## Key Areas
+Develop an executive cybersecurity threat assessment and digital forensic strategy to identify security gaps, assess potential risks, and recommend appropriate security measures.
 
-- AI-enabled phishing and executive impersonation
-- Cybersecurity threat assessment
-- Digital evidence identification and analysis
-- Microsoft 365, Azure, and Entra ID security logs
-- Digital forensic investigation strategy
-- Incident assessment and response
-- Security recommendations and risk mitigation
+### Main Project Phases
 
-## Project Materials
+1. **Assess:** Examine the organization, assets, and cybersecurity threats.
+2. **Analyse:** Evaluate security weaknesses, threats, and gaps.
+3. **Identify:** Identify relevant digital evidence and potential unauthorized access.
+4. **Evaluate:** Assess risks and potential business impact.
+5. **Prioritize:** Recommend and prioritize security improvements.
 
-Selected project materials include the written report, investigation strategy, evidence analysis, recommendations, and supporting diagrams.
+### Key Deliverables
+
+- Cybersecurity threat and risk assessment
+- Digital forensic evidence analysis
+- SWOT and security gap assessment
+- Investigation findings and incident timeline
+- Prioritized security recommendations
+- Implementation roadmap
+
+### Skills Demonstrated
+
+Digital forensics, AI-enabled phishing analysis, Microsoft 365 and Azure security monitoring, identity security, risk assessment, incident response, and security planning.
+
